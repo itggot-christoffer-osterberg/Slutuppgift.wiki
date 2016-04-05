@@ -2,11 +2,11 @@
 
 ### Student
 
-Min applikation kommer användas av elever samt lärare på skolan som har tekniska problem och behöver hjälp av någon admin/tekniker som skall kunna lösa problemet.
+Min applikation kommer användas av elever på skolan som har tekniska problem och behöver hjälp av någon admin/tekniker som skall kunna lösa problemet.
 
 ### Lärare
 
-Lärare kommer använda applikationen för tekniska problem de behöver hjälp med, problemen kommer antagligen skilja sig en aning från elevers problem.
+Lärare på skolan kommer använda applikationen för tekniska problem de behöver hjälp med, problemen kommer antagligen skilja sig en aning från elevers problem.
 
 ### Admin
 
