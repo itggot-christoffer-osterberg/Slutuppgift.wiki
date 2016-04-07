@@ -1,3 +1,7 @@
 ### Joakim von IT-Tekniker
 
-Joakim är en av IT-Gymnasiet Göteborgs IT-tekniker som åker till skolan klockan 07:40 på morgonen i sin sprillans nya rosa tuk-tuk. När han har parkerat går han in i lärarrummet och tar en kopp svart kaffe i sin ITG-mugg och sätter sig på sitt kontor och lyssnar på Dr. Bombay med Nasir. Under dagen får Joakim sammanlagt 13 tekniska problem som elever behöver hjälp med.
+Joakim är en av IT-Gymnasiet Göteborgs IT-tekniker som åker till skolan klockan 07:40 på morgonen i sin sprillans nya rosa tuk-tuk. När han har parkerat går han in i lärarrummet och tar en kopp svart kaffe i sin ITG-mugg och sätter sig på sitt kontor där han föredrar att lyssna på Dr. Bombay med Nasir. Under dagen får Joakim sammanlagt 13 tekniska problem som elever behöver hjälp med. 13 tekniska problem på en dag är ganska mycket och det är väldigt osmidigt att elever inte vet när problemen är lösta. Datorerna står på Joakims kontor väldigt länge och tar plats och att få massa mejl med frågor är väldigt osmidigt tycker han. Joakim känner att han behöver ett bättre system för att kunna ta hand om elevernas problem...
+
+### Hassan von Harmångatekniskaproblem
+
+Hassan går årskurs 1 på teknikprogrammet på IT-Gymnasiet Göteborg. Han är relativt ny på skolan och har inte lärt sig riktigt hur sin dator fungerar än. Tidigare har han bara använt iOS och Linux så naturligtvis vet han inte riktigt hur Windows fungerar. Han har många tekniska problem och börjar skämmas lite för att gå in till Joakim varje gång det blir fel. Han önskar att det fanns något lättare sätt att ställa frågor till Joakim utan att behöva gå ner till bottenvåningen varje gång. Om det ändå fanns ett sådant...
