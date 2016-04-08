@@ -24,7 +24,7 @@ När Hassan har fått ett mejl att problemet är löst går han in och läser oc
 
 Nu när Hassan har löst sitt problem klickar han på "Logga ut" knappen och tas tillbaka till inloggningssidan.
 
-### Logga in (lärare)
+### Inloggning (lärare)
 
 Majken behöver hjälpa en elev med ett tekniskt problem så hon går in på weloveitproblems.se där hon väljer att logga in som lärare, hon loggar in med sin itggot inloggning och länkas till "Mina ärenden"
 
@@ -36,7 +36,7 @@ Hon börjar med att kolla på sidans FAQ och klickar just därför på FAQ och v
 
 Majken väljer "skapa ärende åt elev" och länkas till sidan där man skapar ett ärende. Hon skriver in namnet på eleven ärendet skapas åt samt elevens itggot mejl så att både läraren och elev kan få aviseringar när ärendet uppdateras. Hon fyller i alla fält som en vanlig elev gör när de skapar ett ärende och trycker på spara. Nu kommer både eleven och läraren få aviseringar när ärendet uppdateras, detta eftersom eleven kanske inte har tillgång till sin mejl då datorn kanske är sönder, då kan istället läraren informera eleven när något händer.
 
-### Logga in (admin)
+### Inloggning (admin)
 
 Joakim behöver logga in på weloveitproblems.se, så han surfar in på sidan, väljer att logga in som admin och fyller i användernamn och lösenord. Som admin länkas han inte till "Mina Ärenden" utan istället kommer han till en sida med alla ärenden som skall besvaras, där ärendena är sorterade så att de senast skapade ärendena hamnar längst ner på sidan.
 
