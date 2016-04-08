@@ -52,6 +52,6 @@ Från sidan med alla aktiva ärenden som skall besvaras klickar Joakim på admin
 
 ### Visa / Uppdatera knowledgebase (admin)
 
-### Rensa Ärenden
+### Rensa Ärenden (admin)
 
-### Visa / tilldela otilldelade ärenden
+### Visa / tilldela otilldelade ärenden (admin)
