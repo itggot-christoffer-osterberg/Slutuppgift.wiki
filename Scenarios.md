@@ -2,7 +2,7 @@
 
 Hassan von Harmångatekniskaproblem behöver gå in på weloveitproblems.se för att få lite hjälp med ett problem han har fått med sin dator. Väl inne på sidan klickar han i att han är elev och inte lärare eller admin. Han loggar in med samma inloggning som sin skolmejl d.v.s. sin itggot mejl, han skriver även i samma lösenord som för sin mejl. Tillslut klickar han på "Logga in" och så är han länkas direkt till "Mina ärenden", där det för tillfället bara finns ett gammalt, avslutat ärende som finns under "Avslutade Ärenden".
 
-### Skapa ett ärende (elev)
+### Skapa ett ärende
 
 Hassan går direkt in på "skapa ett ärende" där han klickar i kategorin nätverksproblem och får då direkt upp en länk till en FAQ för nätverksproblem. Han trycker på länken och kommer in på en ny sida. Överst står det FAQ och kategorin nätverk. Han letar igenom de olika frågorna efter något som liknar hans egen men hittar inget, därför klickar han på "tillbaka till skapa ärende".
 
@@ -37,3 +37,15 @@ Hon börjar med att kolla på sidans FAQ och klickar just därför på FAQ och v
 Majken väljer "skapa ärende åt elev" och länkas till sidan där man skapar ett ärende. Hon skriver in namnet på eleven ärendet skapas åt samt elevens itggot mejl så att både läraren och elev kan få aviseringar när ärendet uppdateras. Hon fyller i alla fält som en vanlig elev gör när de skapar ett ärende och trycker på spara. Nu kommer både eleven och läraren få aviseringar när ärendet uppdateras, detta eftersom eleven kanske inte har tillgång till sin mejl då datorn kanske är sönder, då kan istället läraren informera eleven när något händer.
 
 ### Logga in (admin)
+
+Joakim behöver logga in på weloveitproblems.se, så han surfar in på sidan, väljer att logga in som admin och fyller i användernamn och lösenord. Som admin länkas han inte till "Mina Ärenden" utan istället kommer han till en sida med alla ärenden som skall besvaras, där ärendena är sorterade så att de senast skapade ärendena hamnar längst ner på sidan.
+
+Även admins kan skapa ärenden åt en elev
+
+### Uppdatera ett ärende (admin)
+
+Som admin kan Joakim uppdatera och svara på elever och lärares ärenden. Joakim klickar på det översta ärendet och länkas till det ärendets sida. Här kan Joakim klicka på "Uppdatera ärende" där han skriver till ett nytt meddelande där det står hur man löser problemet, han kan bifoga en fil om det skulle vara till hjälp för eleven. Joakim kan även välja status på ärendet där det finns flera alternativ samt ett fält där han själv kan skriva i status om det skulle vara något speciellt som sällan behöver användas. Slutligtvis klickar Joakim på "begär stägning av ärendet", detta gör att eleven kan välja om Joakims svar har hjälpt och löst problemet. Om eleven nu kan lösa problemet får eleven själv stänga ärendet(om eleven inte själv stänger ärendet när en admin har begärt att stänga det kommer ärendet att stängas av sig själv efter 24 timmar).
+
+### Visa / ta bort admins
+
+Från sidan med alla aktiva ärenden som skall besvaras klickar Joakim på adminlista och länkas till en sida där alla admins står listade. Härifrån Vill Joakim ta bort en speciell admin eftersom den personen inte längre jobbar på skolan.
