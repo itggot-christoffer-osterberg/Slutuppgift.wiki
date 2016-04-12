@@ -48,10 +48,15 @@ Som admin kan Joakim uppdatera och svara på elever och lärares ärenden. Joaki
 
 ### Visa / ta bort admins
 
-Från sidan med alla aktiva ärenden som skall besvaras klickar Joakim på adminlista och länkas till en sida där alla admins står listade. Härifrån Vill Joakim ta bort en speciell admin eftersom den personen inte längre jobbar på skolan.
+Från sidan med alla aktiva ärenden som skall besvaras klickar Joakim på adminlista och länkas till en sida där alla admins står listade. Härifrån Vill Joakim ta bort en speciell admin eftersom den personen inte längre jobbar på skolan. Joakim klickar på "uppdatera listan" där han kan välja att lägga till eller ta bort en admin. Joakim skriver in kontonamnet och väljer "ta bort".
 
 ### Visa / Uppdatera knowledgebase (admin)
+Som admin är det bra att kunna uppdatera FAQ:n så Joakim klickar på FAQ och väljer uppdatera där han anger kategori, frågan och svaret. För admins står det även vem det är som har skapat frågan. Joakim klickar på spara och frågan hamnar längst upp i FAQ:n.
 
 ### Rensa Ärenden (admin)
+Det kan även vara så att det blir för många ärenden och ärenden som gamla skolelever har skapat finns ju kvar. Därför är det viktigt att kunna rensa ärenden. Joakim klickar på "Alla ärenden" där en lista där det står vad det är för ärende, vilken kategori ärendet tillhör, vem det är som har skapat den och när ärendet har skapats. Joakim väljer uppdatera och kan markera flera ärenden och tillslut välja ta bort. Han klickar sist på spara och de gamla ärendena har tagits bort.
 
 ### Visa / tilldela otilldelade ärenden (admin)
+När ett ärende skapas kan man tilldela det till en viss admin eller så kan man välja att inte göra det. Om det är otilldelat hamnar dessa i "otilldelade ärenden" som endast admins kan se. Varje admin kan gå in här och tilldela ett orilldelat ärende en admin så att varje admin har sina egna ärenden att svara på.
+
+Joakim går in på "otilldelade ärenden" och kan i listan tilldela varje ärende en admin eller så kan han klicka på ett ärende där han kan ta reda på mer vad det handlar om och även därifrån tilldela en admin. Till sist sparar han och ärendet ploppar upp i hans egna ärendelista.
