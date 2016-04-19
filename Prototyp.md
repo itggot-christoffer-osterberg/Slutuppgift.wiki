@@ -57,7 +57,7 @@ Man skall även kunna se alla användare och blockera en användare om den t.ex 
 
 ### Här under finns några exempel på hur sidan kommer se ut som mobilanpassad
 
-![inlogg, mina ärenden, skapa ärende](https://github.com/itggot-christoffer-osterberg/Slutuppgift/blob/master/mockup15-page-001.jpg)
-![aktiva ärenden, alla ärenden, uppdatera admins](https://github.com/itggot-christoffer-osterberg/Slutuppgift/blob/master/mockup16-page-001.jpg)
 
 Sidan kommer se väldigt lik ut men ihoptryckt och utan de _färgade_ sidorna som finns på den storskärmsanpassade sidan. Istället för en hel "tab" uppe på sidan kommer det finnas en drop down tab längst upp till vänster. Några få saker kommer försvinna men för det mesta är det bara mer ihoptryckt så att allt passar på en mobilskärm istället.
+![inlogg, mina ärenden, skapa ärende](https://github.com/itggot-christoffer-osterberg/Slutuppgift/blob/master/mockup15-page-001.jpg)
+![aktiva ärenden, alla ärenden, uppdatera admins](https://github.com/itggot-christoffer-osterberg/Slutuppgift/blob/master/mockup16-page-001.jpg)
