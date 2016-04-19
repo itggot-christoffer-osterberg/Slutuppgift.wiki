@@ -60,3 +60,9 @@ Det kan även vara så att det blir för många ärenden och ärenden som gamla 
 När ett ärende skapas kan man tilldela det till en viss admin eller så kan man välja att inte göra det. Om det är otilldelat hamnar dessa i "otilldelade ärenden" som endast admins kan se. Varje admin kan gå in här och tilldela ett orilldelat ärende en admin så att varje admin har sina egna ärenden att svara på.
 
 Joakim går in på "otilldelade ärenden" och kan i listan tilldela varje ärende en admin eller så kan han klicka på ett ärende där han kan ta reda på mer vad det handlar om och även därifrån tilldela en admin. Till sist sparar han och ärendet ploppar upp i hans egna ärendelista.
+
+### Visa alla användare
+Det finns en sida där en admin kan gå in och se alla användare där han även kan uppdatera, ta bort och blockera användare.
+
+### Blockera användare
+Vissa elever har missbrukat systemet och skapar för många onödiga ärenden. Joakim vill blockera dessa användare och går därför in på alla användare och trycker på blockeraknappen som finns för varje användare. Därefter kommer en avblockeraknapp upp om Joakim skulle ändra sig eller klickade fel.
