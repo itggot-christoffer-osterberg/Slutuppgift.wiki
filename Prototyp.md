@@ -1,6 +1,6 @@
 
 Detta är startsidan där man loggar in med sin itggotmejl.
-![Startsida](https://github.com/itggot-christoffer-osterberg/Slutuppgift/blob/master/mockup01-page-001.jpg)
+![Startsida](https://github.com/itggot-christoffer-osterberg/Slutuppgift/blob/master/mockup/mockup01-page-001.jpg)
 
 
 När man har loggat in länkas man till "Mina Ärenden", som är sorterade då de aktiva står längst upp och de stängda underst.
